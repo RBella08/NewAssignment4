@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\NewAssignment4\no6\bin\Debug\net10.0\No6.exe
+C:\Users\HP\Desktop\NewAssignment4\no6\bin\Debug\net10.0\No6.deps.json
+C:\Users\HP\Desktop\NewAssignment4\no6\bin\Debug\net10.0\No6.runtimeconfig.json
+C:\Users\HP\Desktop\NewAssignment4\no6\bin\Debug\net10.0\No6.dll
+C:\Users\HP\Desktop\NewAssignment4\no6\bin\Debug\net10.0\No6.pdb
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\No6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\No6.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\No6.AssemblyInfo.cs
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\No6.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\No6.dll
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\refint\No6.dll
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\No6.pdb
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\No6.genruntimeconfig.cache
+C:\Users\HP\Desktop\NewAssignment4\no6\obj\Debug\net10.0\ref\No6.dll
